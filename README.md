@@ -34,7 +34,7 @@
 | Project | What it does | Stack |
 |---|---|---|
 | **SafarCare** *(in progress)* | Medical travel platform: patients abroad upload reports, partner doctors give opinions and cost estimates in their own portal, and the team plans flights, pickup, stay and hospital appointments. | Spring Boot · Spring Security · Thymeleaf · PostgreSQL |
-| **[Pathway EB-5 website](https://github.com/AlishaBisagN/pathwayeb5-website)** | Business website with booking and WhatsApp lead capture, deployed on Render with a Neon PostgreSQL database and a custom domain. | Spring Boot · PostgreSQL · Render |
+| **Pathway EB-5 website** *(client project)* | Business website with booking and WhatsApp lead capture, deployed on Render with a Neon PostgreSQL database and a custom domain. | Spring Boot · PostgreSQL · Render |
 | **Government ERP modules** *(work, private)* | Vendor registration, works monitoring and cost-estimation modules used by large government departments. | Java · Spring · JSP · PostgreSQL |
 
 ### 📊 GitHub stats
